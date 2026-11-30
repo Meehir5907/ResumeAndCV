@@ -1,0 +1,164 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage[hidelinks]{hyperref}
+
+\ifdefined\pdfgentounicode
+  \input{glyphtounicode}
+  \pdfgentounicode=1
+\fi
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Balanced Margin Adjustments
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.6in}
+\addtolength{\textwidth}{1.2in}
+\addtolength{\topmargin}{-0.85in}
+\addtolength{\textheight}{1.75in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Tighter Section Spacing for Single-Page Density
+\titleformat{\section}{
+  \vspace{-7.5pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5.5pt}]
+
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{\linewidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-2pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{\linewidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-2pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \vspace{-2pt}\item
+    \begin{tabular*}{\linewidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-3pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-2pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=8pt, label={}, topsep=3.5pt, partopsep=0pt, itemsep=4.5pt, parsep=0pt]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}\vspace{-4pt}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=14pt, topsep=1.5pt, partopsep=0pt, itemsep=1.5pt, parsep=0pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-2pt}}
+
+\begin{document}
+
+\begin{center}
+    \textbf{\Huge \scshape Meehir Prabhakar} \\ \vspace{1pt}
+    \small +91 6304385747 $|$ \href{mailto:meehir.work@gmail.com}{\underline{meehir.work@gmail.com}} $|$
+    \href{https://linkedin.com/in/meehir-prabhakar}{\underline{linkedin.com/in/meehir-prabhakar}} $|$
+    \href{https://github.com/Meehir5907}{\underline{github.com/Meehir5907}} $|$
+    \href{https://meehir.vercel.app}{\underline{meehir.vercel.app}}
+\end{center}
+\vspace{-12pt}
+
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {VIT-AP University}{Amaravati, India}
+      {B.Tech in Computer Science and Engineering}{Aug 2023 -- Jun 2027 (Expected)}
+  \resumeSubHeadingListEnd
+
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=8pt, label={}, topsep=2.5pt, partopsep=0pt, itemsep=1pt, parsep=0pt]
+    \small{\item{
+     \textbf{Security \& Forensics}{: Wireshark, Snort, Suricata, Volatility 3, AVML, SIEM, MDR, Digital \& Memory Forensics} \\
+     \textbf{Systems, APIs \& Cloud}{: Linux (KVM, Kernel Tuning, Cron), Docker, Kubernetes, FastAPI, SQLite, Neo4j, Git, GitHub} \\
+     \textbf{Languages}{: Python, C, C++, SQL, Bash, Go} \\
+     \textbf{Security Analytics \& ML}{: Scikit-Learn, PyTorch, TensorFlow, OpenCV, FAISS, SHAP, LIME, Isolation Forest, One-Class SVM} \\
+     \textbf{Core Domains}{: Cybersecurity, Information Security, Network Security, Application Security, Anomaly Detection, Threat Correlation}
+    }}
+ \end{itemize}
+ \vspace{-4pt}
+
+\section{Cybersecurity \& Engineering Projects}
+  \resumeSubHeadingListStart
+    \resumeProjectHeading
+      {\textbf{Chakshu (AI SIEM \& MDR Pipeline)} $|$ \emph{Python, Scikit-Learn, SHAP, LIME}}{Jan 2026 -- May 2026}
+      \resumeItemListStart
+        \resumeItem{\textbf{Security Telemetry Normalization:} Engineered an AI-driven SIEM and MDR framework normalizing heterogeneous network flows, web application logs, and OS telemetry (Loghub, LANL, CICIDS) into a unified JSON schema.}
+        \resumeItem{\textbf{Network Security (L3/L4 Detection):} Deployed Isolation Forests on network flow telemetry to identify anomalous traffic behavior and transport-layer intrusions across benchmark security datasets.}
+        \resumeItem{\textbf{Application Security (L7 Threat Isolation):} Trained One-Class SVMs with TF-IDF character N-grams to isolate web application threats and authentication anomalies across application and access logs.}
+        \resumeItem{\textbf{Threat Correlation \& Risk Attribution:} Built a central Fusion Engine using a 60-second temporal sliding window for cross-layer cyber threat correlation, integrating SHAP and LIME for explainable attribution and triage reporting.}
+        \resumeItem{GitHub: \href{https://github.com/Meehir5907/Chakshu}{\underline{github.com/Meehir5907/Chakshu}}}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{Dhwani (Networked Embedded AR System)} $|$ \emph{ESP32-S3, Python, UDP, Faster-Whisper, SpeechBrain}}{Aug 2026 -- Nov 2026}
+      \resumeItemListStart
+        \resumeItem{Integrated a 4-channel INMP441 MEMS microphone array on an ESP32-S3-WROOM-1 streaming low-latency audio over 2.4 GHz Wi-Fi UDP with custom packet reconstruction and real-time backend ingestion.}
+        \resumeItem{Built a Python processing pipeline combining Faster-Whisper, GCC-PHAT localization, SpeechBrain speaker tracking, and fuzzy trigger detection to drive real-time HUD, haptic, and RGB LED alerts.}
+        \resumeItem{GitHub: \href{https://github.com/Dhwani-AR/ar-accessibility-glasses}{\underline{github.com/Dhwani-AR/ar-accessibility-glasses}}}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {TechtoGreen Drone \& Robotics Private Limited}{Amaravati, Andhra Pradesh, India}
+      {AI/ML and Computer Vision Intern}{Dec 2024 -- May 2026}
+      \resumeItemListStart
+        \resumeItem{\textbf{Security Platform Engineering (SentinelHelm):} Engineered a real-time security surveillance platform integrating YOLO threat/weapon detection, pose heuristics, and ArcFace/FAISS Person-of-Interest (POI) tracking backed by an SQLite metadata database and asynchronous QThreadPool processing.}
+        \resumeItem{\textbf{Automated Reporting \& API Services:} Built a FastAPI backend generating structured, bilingual (English and Telugu) PDF diagnostic reports (fpdf2, uharfbuzz) to document detection findings, metrics, and actionable recommendations.}
+        \resumeItem{\textbf{Compliance Auditing \& Monitoring:} Developed real-time occupational safety pipelines (YOLOv8, MediaPipe Pose) verifying hardhat and posture compliance while exporting timestamped video logs for compliance auditing.}
+        \resumeItem{\textbf{Unsupervised Anomaly Detection:} Designed anomaly detection pipelines applying Savitzky-Golay filtering, PCA, DBSCAN clustering, Isolation Forests, and One-Class SVMs across spectral and visual datasets.}
+        \resumeItem{\textbf{Systems \& Telemetry Integration:} Synchronized C++ and Python services with live MAVLink, serial (ESP32), and YDLIDAR G2 telemetry streams, and built a mock telemetry injector for controlled, hardware-free testing.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {The Machine Learning Club, VIT-AP}{Amaravati, Andhra Pradesh, India}
+      {Technical \& Project Team Member}{Oct 2023 -- May 2025}
+      \resumeItemListStart
+        \resumeItem{Collaborated on open-source engineering initiatives and built a 3D game in Godot (GDScript) with state-persistent UIs, dynamic minimaps, and NavigationMesh pathfinding (\href{https://github.com/MLC-VIT-AP/PAC_3D}{\underline{github.com/MLC-VIT-AP/PAC\_3D}}).}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+\section{Awards \& Achievements}
+ \begin{itemize}[leftmargin=8pt, label={}, topsep=2.5pt, partopsep=0pt, itemsep=1pt, parsep=0pt]
+    \small{\item{
+     \textbf{1st Place, Innovative Model (AI \& DS):} Siddhartha Academy of Higher Education Innovation Day (Oct 2025). \\
+     \textbf{AI Hackathon 2025:} AIMERS Letter of Appreciation (Feb 2025). \\
+     \textbf{Ideathon 2K25:} Innovation Showcase Participant at Chalapathi Institute of Engineering \& Technology (Mar 2025).
+    }}
+ \end{itemize}
+ \vspace{-4pt}
+
+\end{document}
