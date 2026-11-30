@@ -26,8 +26,8 @@
 \addtolength{\oddsidemargin}{-0.6in}
 \addtolength{\evensidemargin}{-0.6in}
 \addtolength{\textwidth}{1.2in}
-\addtolength{\topmargin}{-0.85in}
-\addtolength{\textheight}{1.75in}
+\addtolength{\topmargin}{-0.88in}
+\addtolength{\textheight}{1.80in}
 
 \urlstyle{same}
 
@@ -37,8 +37,8 @@
 
 % Tighter Section Spacing for Single-Page Density
 \titleformat{\section}{
-  \vspace{-7.5pt}\scshape\raggedright\large
-}{}{0em}{}[\color{black}\titlerule \vspace{-5.5pt}]
+  \vspace{-8.5pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-6pt}]
 
 \newcommand{\resumeItem}[1]{
   \item\small{
@@ -72,9 +72,9 @@
 
 \renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
 
-\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=8pt, label={}, topsep=3.5pt, partopsep=0pt, itemsep=4.5pt, parsep=0pt]}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=8pt, label={}, topsep=2pt, partopsep=0pt, itemsep=2.5pt, parsep=0pt]}
 \newcommand{\resumeSubHeadingListEnd}{\end{itemize}\vspace{-4pt}}
-\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=14pt, topsep=1.5pt, partopsep=0pt, itemsep=1.5pt, parsep=0pt]}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=14pt, topsep=1pt, partopsep=0pt, itemsep=0.8pt, parsep=0pt]}
 \newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-2pt}}
 
 \begin{document}
@@ -93,16 +93,19 @@
     \resumeSubheading
       {VIT-AP University}{Amaravati, India}
       {B.Tech in Computer Science and Engineering}{Aug 2023 -- Jun 2027 (Expected)}
+      \resumeItemListStart
+        \resumeItem{\textbf{Relevant Coursework:} Cyber Security and Digital Forensics (CSE2011)}
+      \resumeItemListEnd
   \resumeSubHeadingListEnd
 
 \section{Technical Skills}
- \begin{itemize}[leftmargin=8pt, label={}, topsep=2.5pt, partopsep=0pt, itemsep=1pt, parsep=0pt]
+ \begin{itemize}[leftmargin=8pt, label={}, topsep=1.5pt, partopsep=0pt, itemsep=0.8pt, parsep=0pt]
     \small{\item{
-     \textbf{Security \& Forensics}{: Wireshark, Snort, Suricata, Volatility 3, AVML, SIEM, MDR, Digital \& Memory Forensics} \\
-     \textbf{Systems, APIs \& Cloud}{: Linux (KVM, Kernel Tuning, Cron), Docker, Kubernetes, FastAPI, SQLite, Neo4j, Git, GitHub} \\
+     \textbf{Security \& Forensics}{: Burp Suite, Nmap, Wireshark, Snort, Suricata, Volatility 3, FTK Imager, AVML, NetFlow (nfdump)} \\
+     \textbf{Systems, APIs \& Cloud}{: Linux (KVM, Kernel Tuning), Docker, Kubernetes, FastAPI, SQLite, Neo4j, Git, GitHub} \\
      \textbf{Languages}{: Python, C, C++, SQL, Bash, Go} \\
-     \textbf{Security Analytics \& ML}{: Scikit-Learn, PyTorch, TensorFlow, OpenCV, FAISS, SHAP, LIME, Isolation Forest, One-Class SVM} \\
-     \textbf{Core Domains}{: Cybersecurity, Information Security, Network Security, Application Security, Anomaly Detection, Threat Correlation}
+     \textbf{Security Analytics \& ML}{: Scikit-Learn, PyTorch, TensorFlow, FAISS, SHAP, LIME, Isolation Forest, One-Class SVM} \\
+     \textbf{Core Domains}{: Information, Network \& Application Security, Vulnerability Assessment, SIEM/MDR, Digital Forensics}
     }}
  \end{itemize}
  \vspace{-4pt}
@@ -112,19 +115,24 @@
     \resumeProjectHeading
       {\textbf{Chakshu (AI SIEM \& MDR Pipeline)} $|$ \emph{Python, Scikit-Learn, SHAP, LIME}}{Jan 2026 -- May 2026}
       \resumeItemListStart
-        \resumeItem{\textbf{Security Telemetry Normalization:} Engineered an AI-driven SIEM and MDR framework normalizing heterogeneous network flows, web application logs, and OS telemetry (Loghub, LANL, CICIDS) into a unified JSON schema.}
-        \resumeItem{\textbf{Network Security (L3/L4 Detection):} Deployed Isolation Forests on network flow telemetry to identify anomalous traffic behavior and transport-layer intrusions across benchmark security datasets.}
-        \resumeItem{\textbf{Application Security (L7 Threat Isolation):} Trained One-Class SVMs with TF-IDF character N-grams to isolate web application threats and authentication anomalies across application and access logs.}
-        \resumeItem{\textbf{Threat Correlation \& Risk Attribution:} Built a central Fusion Engine using a 60-second temporal sliding window for cross-layer cyber threat correlation, integrating SHAP and LIME for explainable attribution and triage reporting.}
+        \resumeItem{\textbf{Security Telemetry Normalization:} Engineered an AI-driven SIEM and MDR framework normalizing heterogeneous network flows, web logs, and OS telemetry (Loghub, LANL, CICIDS) into a unified JSON schema.}
+        \resumeItem{\textbf{Network \& Application Threat Detection:} Deployed Isolation Forests for L3/L4 network flow anomalies and One-Class SVMs with TF-IDF character N-grams for L7 web and authentication threat isolation.}
+        \resumeItem{\textbf{Threat Correlation \& Risk Attribution:} Built a Fusion Engine using a 60-second temporal sliding window for cross-layer cyber threat correlation, integrating SHAP and LIME for explainable threat attribution.}
         \resumeItem{GitHub: \href{https://github.com/Meehir5907/Chakshu}{\underline{github.com/Meehir5907/Chakshu}}}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{Security Assessment \& Digital Forensics Labs} $|$ \emph{Burp Suite, Nmap, Volatility 3, FTK Imager, PyTorch}}{Jan 2026 -- Apr 2026}
+      \resumeItemListStart
+        \resumeItem{\textbf{Web \& Network Testing:} Intercepted HTTP POST requests in Burp Suite to exploit command injection on Dockerized DVWA; ran service enumeration, NSE vuln scans, and firewall evasion via Nmap.}
+        \resumeItem{\textbf{Traffic Analysis \& ML IDS:} Simulated DoS/DDoS floods (\texttt{hping3}, \texttt{siege}, \texttt{slowloris}) and ARP spoofing (Bettercap), analyzed Wireshark/NetFlow (\texttt{nfdump}) logs, and trained a PyTorch Transformer on CICIDS2017 (99.79\% acc, 0.9875 F1).}
+        \resumeItem{\textbf{Disk \& Memory Forensics:} Investigated Windows disk images (\texttt{disk.E01}) in FTK Imager (SAM/SYSTEM hives, USBSTOR, browser history) and RAM dumps in Volatility 3 (\texttt{pslist}, \texttt{psscan}, \texttt{malfind}, \texttt{netscan}, \texttt{cmdline}) and AVML.}
       \resumeItemListEnd
 
     \resumeProjectHeading
       {\textbf{Dhwani (Networked Embedded AR System)} $|$ \emph{ESP32-S3, Python, UDP, Faster-Whisper, SpeechBrain}}{Aug 2026 -- Nov 2026}
       \resumeItemListStart
-        \resumeItem{Integrated a 4-channel INMP441 MEMS microphone array on an ESP32-S3-WROOM-1 streaming low-latency audio over 2.4 GHz Wi-Fi UDP with custom packet reconstruction and real-time backend ingestion.}
-        \resumeItem{Built a Python processing pipeline combining Faster-Whisper, GCC-PHAT localization, SpeechBrain speaker tracking, and fuzzy trigger detection to drive real-time HUD, haptic, and RGB LED alerts.}
-        \resumeItem{GitHub: \href{https://github.com/Dhwani-AR/ar-accessibility-glasses}{\underline{github.com/Dhwani-AR/ar-accessibility-glasses}}}
+        \resumeItem{Built a networked ESP32-S3 audio pipeline streaming 4-channel INMP441 mic data over Wi-Fi UDP with packet reconstruction, Faster-Whisper ASR, and SpeechBrain (\href{https://github.com/Dhwani-AR/ar-accessibility-glasses}{\underline{github.com/Dhwani-AR/ar-accessibility-glasses}}).}
       \resumeItemListEnd
   \resumeSubHeadingListEnd
 
@@ -135,8 +143,8 @@
       {TechtoGreen Drone \& Robotics Private Limited}{Amaravati, Andhra Pradesh, India}
       {AI/ML and Computer Vision Intern}{Dec 2024 -- May 2026}
       \resumeItemListStart
-        \resumeItem{\textbf{Security Platform Engineering (SentinelHelm):} Engineered a real-time security surveillance platform integrating YOLO threat/weapon detection, pose heuristics, and ArcFace/FAISS Person-of-Interest (POI) tracking backed by an SQLite metadata database and asynchronous QThreadPool processing.}
-        \resumeItem{\textbf{Automated Reporting \& API Services:} Built a FastAPI backend generating structured, bilingual (English and Telugu) PDF diagnostic reports (fpdf2, uharfbuzz) to document detection findings, metrics, and actionable recommendations.}
+        \resumeItem{\textbf{Security Platform (SentinelHelm):} Built a real-time security platform integrating YOLO threat/weapon detection, pose heuristics, and ArcFace/FAISS POI tracking backed by SQLite and QThreadPool.}
+        \resumeItem{\textbf{Automated Reporting \& API Services:} Built a FastAPI backend generating structured, bilingual (English and Telugu) PDF diagnostic reports (fpdf2, uharfbuzz) documenting detection findings, metrics, and remediation steps.}
         \resumeItem{\textbf{Compliance Auditing \& Monitoring:} Developed real-time occupational safety pipelines (YOLOv8, MediaPipe Pose) verifying hardhat and posture compliance while exporting timestamped video logs for compliance auditing.}
         \resumeItem{\textbf{Unsupervised Anomaly Detection:} Designed anomaly detection pipelines applying Savitzky-Golay filtering, PCA, DBSCAN clustering, Isolation Forests, and One-Class SVMs across spectral and visual datasets.}
         \resumeItem{\textbf{Systems \& Telemetry Integration:} Synchronized C++ and Python services with live MAVLink, serial (ESP32), and YDLIDAR G2 telemetry streams, and built a mock telemetry injector for controlled, hardware-free testing.}
