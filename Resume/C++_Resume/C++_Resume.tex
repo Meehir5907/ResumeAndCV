@@ -1,0 +1,127 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage[letterpaper, left=0.5in, right=0.5in, top=0.45in, bottom=0.45in]{geometry}
+\usepackage[english]{babel}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+
+\ifdefined\pdfgentounicode
+  \input{glyphtounicode}
+  \pdfgentounicode=1
+\fi
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Section Formatting
+\titleformat{\section}{
+  \vspace{-6pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\titlerule \vspace{-5pt}]
+
+% Custom Resume Macros
+\newcommand{\resumeItem}[1]{
+  \item\small{#1}
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{\linewidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small #3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-2pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \vspace{-2pt}\item
+    \begin{tabular*}{\linewidth}{l@{\extracolsep{\fill}}r}
+      \small #1 & \small #2 \\
+    \end{tabular*}\vspace{-3pt}
+}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=6pt, label={}, topsep=3pt, partopsep=0pt, itemsep=4pt, parsep=0pt]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}\vspace{-4pt}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=14pt, topsep=2pt, partopsep=0pt, itemsep=1.5pt, parsep=0pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-2pt}}
+
+\begin{document}
+
+\begin{center}
+    \textbf{\Huge \scshape Meehir Prabhakar} \\ \vspace{2pt}
+    \small +91 6304385747 $|$
+    \href{mailto:meehir.work@gmail.com}{\underline{meehir.work@gmail.com}} $|$
+    \href{https://www.linkedin.com/in/meehir-prabhakar}{\underline{linkedin.com/in/meehir-prabhakar}} $|$
+    \href{https://github.com/Meehir5907}{\underline{github.com/Meehir5907}} $|$
+    \href{https://meehir.vercel.app}{\underline{meehir.vercel.app}}
+\end{center}
+\vspace{-10pt}
+
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {VIT-AP University}{Amaravati, India}
+      {B.Tech in Computer Science and Engineering}{Aug 2023 -- Jun 2027 (Expected)}
+  \resumeSubHeadingListEnd
+
+\section{Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {TechtoGreen Drone \& Robotics Private Limited}{Amaravati, Andhra Pradesh, India}
+      {AI/ML and Computer Vision Intern}{Dec 2024 -- May 2026}
+      \resumeItemListStart
+        \resumeItem{\textbf{Autonomous Aquatic Surface Robot (TGWV1):} Interfaced a YDLIDAR G2 sensor with a custom C++ application using YDLidar-SDK to process 360-degree point clouds in real time; built a 30-degree forward-FOV spatial filter (1.2m safe zone) and \texttt{lgpio} directional signaling to drive vessel navigation microcontrollers.}
+        \resumeItem{\textbf{Telemetry, Serial \& Hardware-in-the-Loop Tooling:} Integrated MAVLink telemetry with synchronized GPS and video recording threads, engineered a smart serial port detector for ESP32/Arduino telemetry modules, and built a dynamic mock telemetry injector for hardware-free UI testing.}
+        \resumeItem{\textbf{Qt6/QML Diagnostic \& Visualization Interfaces:} Developed multi-threaded PyQt6 and QML (QtQuick) operator dashboards for real-time sensor monitoring, live stream viewing, and SQLite database management, offloading heavy inference to \texttt{QThreadPool} to prevent UI blocking.}
+        \resumeItem{\textbf{Visual SLAM \& Multi-Sensor Odometry:} Engineered a synchronized data capture pipeline integrating stereo webcams, an MPU9250 IMU, and NMEA GPS receivers via PySerial; built binocular visual SLAM (StereoSGBM, FAST, KLT optical flow) with Levenberg-Marquardt 6-DOF pose optimization.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+\section{Projects}
+  \resumeSubHeadingListStart
+
+    \resumeProjectHeading
+      {\textbf{Autonomous Sewage Maintenance Submarine} $|$ \emph{Raspberry Pi 5, Python, NCNN, Open3D, SONAR, lgpio}}{Jul 2024 -- Nov 2025}
+      \resumeItemListStart
+        \resumeItem{Engineered a neutrally buoyant autonomous underwater vehicle for deep sewage inspection, utilizing an isolated 11.1V dual-battery power architecture to prevent onboard computer brownouts.}
+        \resumeItem{Programmed 3D propulsion and robotic arm actuation via \texttt{lgpio} on headless Linux (Raspberry Pi 5), controlling RS2205 brushless motors through 30A ESCs and a PCA9685 PWM controller.}
+        \resumeItem{Designed a mechanical SONAR imaging system (DYP-A08) with Open3D noise reduction and Matplotlib bicubic interpolation for zero-visibility spatial depth heatmaps, paired with NCNN-optimized YOLOv8n crack segmentation at 15.0 FPS.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{vaak-core (C++ Core Engine)} $|$ \emph{C++, CMake, CTest, SQLite}}{Active Development}
+      \resumeItemListStart
+        \resumeItem{Architected a modular multi-file C++ core library built with CMake, featuring an SQLite-backed persistence layer, structured data models, and an FSRS scheduling engine.}
+        \resumeItem{Implemented automated unit tests with CTest to verify storage, query, and scheduling logic across clean builds (\href{https://gitlab.com/vaakapp/engine/vaak-core}{\underline{gitlab.com/vaakapp/engine/vaak-core}}).}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{Dhwani (AR Accessibility Glasses)} $|$ \emph{ESP32-S3, PlatformIO, UDP, Python, Faster-Whisper}}{Aug 2026 -- Nov 2026}
+      \resumeItemListStart
+        \resumeItem{Architected wearable AR accessibility glasses on an ESP32-S3-WROOM-1 (PlatformIO) driving a vertically mirrored SSD1306 OLED holographic HUD (U8g2), GPIO haptic motor, and RGB LED hardware alerts.}
+        \resumeItem{Integrated a 4-channel INMP441 MEMS microphone array streaming low-latency audio over 2.4 GHz Wi-Fi UDP with custom packet reconstruction, paired with GCC-PHAT directional localization and real-time HUD subtitles (\href{https://github.com/Dhwani-AR/ar-accessibility-glasses}{\underline{github.com/Dhwani-AR/ar-accessibility-glasses}}).}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=6pt, label={}, topsep=3pt, partopsep=0pt, itemsep=1.5pt, parsep=0pt]
+    \small{\item{
+     \textbf{Languages}{: C++, C, Python, Bash, SQL, Go, Zsh, Lua} \\
+     \textbf{Systems, UI \& Tools}{: Linux (KVM, Kernel Tuning, Cron), CMake, CTest, PyQt6, QML (QtQuick), Git, GitHub, GitLab, Docker, Kubernetes, FastAPI, SQLite, PostgreSQL, Wireshark} \\
+     \textbf{Hardware \& Robotics}{: Raspberry Pi 5, ESP32-S3 (PlatformIO), Arduino, YDLIDAR G2 (YDLidar-SDK), MAVLink Telemetry, MPU9250 IMU, DYP-A08 SONAR, NMEA GPS, \texttt{lgpio}, PCA9685 PWM} \\
+     \textbf{Vision \& Perception}{: OpenCV, Visual SLAM, Open3D, NCNN, ONNX, PyTorch, YOLO}
+    }}
+ \end{itemize}
+ \vspace{-4pt}
+
+\section{Awards \& Achievements}
+ \begin{itemize}[leftmargin=6pt, label={}, topsep=3pt, partopsep=0pt, itemsep=1pt, parsep=0pt]
+    \small{\item{
+     \textbf{1st Place, Innovative Model (AI \& DS):} Siddhartha Academy of Higher Education Innovation Day (Oct 2025). \\
+     \textbf{AI Hackathon 2025:} AIMERS Letter of Appreciation (Feb 2025). \\
+     \textbf{Ideathon 2K25:} Innovation Showcase Participant at Chalapathi Institute of Engineering \& Technology (Mar 2025).
+    }}
+ \end{itemize}
+
+\end{document}
