@@ -94,6 +94,9 @@
     \resumeSubheading
       {VIT-AP University}{Amaravati, India}
       {B.Tech in Computer Science and Engineering}{Aug 2023 -- Jun 2027 (Expected)}
+      \resumeItemListStart
+        \resumeItem{\textbf{Relevant Coursework:} Data Structures \& Algorithms, Operating Systems, Computer Networks, Database Management Systems, Computer Organization \& Architecture, Machine Learning, Artificial Intelligence, Cyber Security \& Digital Forensics, Network Intrusion Detection \& Prevention Systems, Linear Algebra, Applied Statistics}
+      \resumeItemListEnd
     \resumeSubheading
       {Bhatnagar International School}{India}
       {PCM (Physics, Chemistry, Mathematics)}{}
@@ -188,8 +191,25 @@
 
 \section{Projects}
   \resumeSubHeadingListStart
+
     \resumeProjectHeading
-      {\textbf{Dhwani (AR Accessibility Glasses)} $|$ \emph{ESP32-S3, Python, Faster-Whisper, SpeechBrain}}{Aug 2026 -- Nov 2026}
+      {\textbf{MemoRe (Cross-Platform N-Back App)} $|$ \emph{C++26, Qt6/QML, SQLite, CMake, CTest, Android NDK}}{Dec 2026 -- Present}      \resumeItemListStart
+        \resumeItem{Architected a quad-ready, dual-active N-Back core engine (\texttt{memore\_core}) in C++26 using bitmask channel modeling, \texttt{std::expected} configuration validation, deterministic \texttt{std::mt19937\_64} sequence generation, and a clock-agnostic state machine decoupled from UI timers.}
+        \resumeItem{Built a Qt6/QML frontend (\texttt{GameBridge}, preloaded \texttt{QSoundEffect} audio, remappable \texttt{KeyMap}, dark/light \texttt{Theme.qml}, and animated \texttt{ScoreScreen.qml}) backed by an abstract \texttt{SessionStore} with swappable SQLite persistence.}
+        \resumeItem{Configured cross-platform desktop and portrait Android NDK builds via \texttt{CMakePresets.json}, and validated sequence math, boundary evaluation, and bridge behavior with automated CTest and QtTest suites under ASan, UBSan, and LeakSanitizer.}
+        \resumeItem{Hosted on GitHub: \href{https://github.com/Meehir5907/Memore}{\underline{github.com/Meehir5907/Memore}}}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{vaak-core (C++ Core Engine)} $|$ \emph{C++26, CMake, CTest, SQLite}}{Oct 2026 -- Present}
+      \resumeItemListStart
+        \resumeItem{Architected a modular multi-file C++26 core library built with CMake under strict compiler flags (\texttt{-Wall -Wextra -Wpedantic}), featuring RAII move-only SQLite wrappers, structured data models, and an FSRS v5 scheduling engine.}
+        \resumeItem{Implemented automated unit tests with CTest to verify storage, query, transaction rollback, and scheduling logic across clean builds.}
+        \resumeItem{Hosted on GitLab: \href{https://gitlab.com/vaakapp/engine/vaak-core}{\underline{gitlab.com/vaakapp/engine/vaak-core}}}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{Dhwani (AR Accessibility Glasses)} $|$ \emph{C++, ESP32-S3, Python, Faster-Whisper, SpeechBrain}}{Aug 2026 -- Nov 2026}
       \resumeItemListStart
         \resumeItem{Architected wearable AR accessibility glasses on an ESP32-S3-WROOM-1 (PlatformIO) with a vertically mirrored SSD1306 OLED holographic HUD (U8g2) and tinted one-way glass.}
         \resumeItem{Integrated a 4-channel INMP441 MEMS microphone array streaming low-latency audio over 2.4 GHz Wi-Fi UDP with custom packet reconstruction.}
@@ -208,6 +228,15 @@
       \resumeItemListEnd
 
     \resumeProjectHeading
+      {\textbf{Cyber Security \& Digital Forensics Labs (CSE2011)} $|$ \emph{Burp Suite, Nmap, Volatility 3, FTK Imager, PyTorch}}{Jan 2026 -- Apr 2026}
+      \resumeItemListStart
+        \resumeItem{\textbf{Web Application Security Testing:} Deployed DVWA in Docker and used Burp Suite proxy interception to inspect HTTP POST requests, URL-encode payloads, and exploit OS command injection.}
+        \resumeItem{\textbf{Network Reconnaissance \& Vulnerability Enumeration:} Executed host discovery, TCP/UDP port sweeps, OS and service fingerprinting, NSE vulnerability scripts, firewall/IDS evasion (fragmentation, decoys, source-port manipulation), and multi-format reporting (\texttt{-oA}) using Nmap.}
+        \resumeItem{\textbf{Traffic Analysis, MITM \& ML Intrusion Detection:} Simulated volumetric, protocol, and L7 DoS/DDoS floods (\texttt{hping3}, \texttt{siege}, \texttt{slowloris}), ARP spoofing and SSL stripping (Bettercap), and credential harvesting (Zphisher); analyzed captures via Wireshark and NetFlow (\texttt{nfdump}), and trained a PyTorch Transformer flow model on CICIDS2017 (99.79\% accuracy, 0.9875 F1) alongside a Random Forest phishing URL detector (97\% accuracy).}
+        \resumeItem{\textbf{Disk \& Memory Forensics:} Investigated Windows disk images (\texttt{disk.E01}) in FTK Imager to extract \texttt{SOFTWARE}, \texttt{SAM}, and \texttt{SYSTEM} registry hives, \texttt{USBSTOR} device history, Chrome SQLite records, and deleted artifacts; analyzed Windows RAM dumps (\texttt{memory.raw}) in Volatility 3 (\texttt{pslist}, \texttt{psscan}, \texttt{malfind}, \texttt{netscan}, \texttt{cmdline}, \texttt{userassist}) and captured Linux memory with AVML and \texttt{dwarf2json}.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
       {\textbf{Autonomous Sewage Maintenance Submarine} $|$ \emph{Python, YOLOv8n, NCNN, Open3D, RPi 5}}{Jul 2024 -- Nov 2025}
       \resumeItemListStart
         \resumeItem{Engineered a neutrally buoyant autonomous submarine for deep sewage inspection to replace manual scavenging, utilizing an isolated 11.1V dual-battery architecture to prevent CPU brownouts.}
@@ -220,9 +249,10 @@
 \section{Technical Skills}
  \begin{itemize}[leftmargin=20pt, label={}]
     \small{\item{
-     \textbf{Languages}{: Python, C, C++, SQL, Go, Bash, Zsh, Lua, Kotlin, GDScript, Scala} \\
-     \textbf{AI, ML \& Vision}{: PyTorch, JAX, TensorFlow, Keras, Scikit-Learn, OpenCV, Matplotlib, YOLO, MediaPipe, FAISS, Transformers, LangChain, SHAP, LIME} \\
-     \textbf{Systems \& Tools}{: Linux (KVM, Kernel Tuning, Cron), Docker, Kubernetes, Git, GitHub, FastAPI, QML, SQLite, PostgreSQL, Neo4j, Volatility 3, AVML, Wireshark, Snort, Suricata} \\
+     \textbf{Languages}{: Python, C, C++ (C++17/20/26), SQL, Go, Bash, Zsh, Lua, Kotlin, GDScript, Scala} \\
+     \textbf{AI, ML \& Vision}{: PyTorch, JAX, TensorFlow, Keras, Scikit-Learn, OpenCV, NumPy, Matplotlib, YOLO, MediaPipe, FAISS, Transformers, LangChain, SHAP, LIME} \\
+     \textbf{Security \& Forensics}{: Burp Suite, Nmap, Wireshark, Snort, Suricata, Volatility 3, FTK Imager, AVML, NetFlow (nfdump), Bettercap} \\
+     \textbf{Systems, UI \& Tools}{: Linux (KVM, Kernel Tuning, Cron), CMake, CTest, ASan, UBSan, LSan, Qt6 (C++, QML/QtQuick, Qt Test, Multimedia), PyQt6, Android NDK, Docker, Kubernetes, Git, GitHub, GitLab, FastAPI, SQLite, PostgreSQL, Neo4j} \\
      \textbf{Hardware \& Edge}{: ESP32-S3, Arduino, LiDAR (YDLIDAR), MAVLink Telemetry, Raspberry Pi} \\
      \textbf{Core Domains}{: Computer Vision, Visual SLAM, Cybersecurity (SIEM, MDR), Digital \& Memory Forensics, Unsupervised Learning}
     }}

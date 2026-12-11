@@ -1,6 +1,6 @@
 \documentclass[letterpaper,11pt]{article}
 
-\usepackage[letterpaper, left=0.5in, right=0.5in, top=0.45in, bottom=0.45in]{geometry}
+\usepackage[letterpaper, left=0.5in, right=0.5in, top=0.4in, bottom=0.4in]{geometry}
 \usepackage[english]{babel}
 \usepackage{titlesec}
 \usepackage{enumitem}
@@ -10,6 +10,7 @@
   \input{glyphtounicode}
   \pdfgentounicode=1
 \fi
+\pagestyle{empty}
 \urlstyle{same}
 \raggedbottom
 \raggedright
@@ -40,9 +41,9 @@
     \end{tabular*}\vspace{-3pt}
 }
 
-\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=6pt, label={}, topsep=3pt, partopsep=0pt, itemsep=4pt, parsep=0pt]}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=6pt, label={}, topsep=2.5pt, partopsep=0pt, itemsep=3.5pt, parsep=0pt]}
 \newcommand{\resumeSubHeadingListEnd}{\end{itemize}\vspace{-4pt}}
-\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=14pt, topsep=2pt, partopsep=0pt, itemsep=1.5pt, parsep=0pt]}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=14pt, topsep=1.5pt, partopsep=0pt, itemsep=1.2pt, parsep=0pt]}
 \newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-2pt}}
 
 \begin{document}
@@ -62,6 +63,9 @@
     \resumeSubheading
       {VIT-AP University}{Amaravati, India}
       {B.Tech in Computer Science and Engineering}{Aug 2023 -- Jun 2027 (Expected)}
+      \resumeItemListStart
+        \resumeItem{\textbf{Relevant Coursework:} Operating Systems, Computer Organization \& Architecture, Computer Networks, Data Structures \& Algorithms, Digital Logic Design}
+      \resumeItemListEnd
   \resumeSubHeadingListEnd
 
 \section{Experience}
@@ -81,22 +85,21 @@
   \resumeSubHeadingListStart
 
     \resumeProjectHeading
-      {\textbf{Autonomous Sewage Maintenance Submarine} $|$ \emph{Raspberry Pi 5, Python, NCNN, Open3D, SONAR, lgpio}}{Jul 2024 -- Nov 2025}
+      {\textbf{MemoRe (Cross-Platform N-Back App)} $|$ \emph{C++26, Qt6/QML, CMake, SQLite, Android NDK}}{Dec 2026 -- Present}
       \resumeItemListStart
-        \resumeItem{Engineered a neutrally buoyant autonomous underwater vehicle for deep sewage inspection, utilizing an isolated 11.1V dual-battery power architecture to prevent onboard computer brownouts.}
-        \resumeItem{Programmed 3D propulsion and robotic arm actuation via \texttt{lgpio} on headless Linux (Raspberry Pi 5), controlling RS2205 brushless motors through 30A ESCs and a PCA9685 PWM controller.}
-        \resumeItem{Designed a mechanical SONAR imaging system (DYP-A08) with Open3D noise reduction and Matplotlib bicubic interpolation for zero-visibility spatial depth heatmaps, paired with NCNN-optimized YOLOv8n crack segmentation at 15.0 FPS.}
+        \resumeItem{Architected a quad-ready N-Back engine (\texttt{memore\_core}) in C++26 using bitmask channel modeling, \texttt{std::expected} error handling, seeded \texttt{std::mt19937\_64} sequence generation, and a clock-agnostic state machine.}
+        \resumeItem{Built a Qt6/QML frontend (\texttt{GameBridge}, \texttt{QSoundEffect}, declarative theming, remappable \texttt{KeyMap}) targeting Linux and Android NDK, backed by a swappable SQLite \texttt{SessionStore} and verified via CTest under ASan, UBSan, and LSan (\href{https://github.com/Meehir5907/Memore}{\underline{github.com/Meehir5907/Memore}}).}
       \resumeItemListEnd
 
     \resumeProjectHeading
-      {\textbf{vaak-core (C++ Core Engine)} $|$ \emph{C++, CMake, CTest, SQLite}}{Active Development}
+      {\textbf{vaak-core (C++ Core Engine)} $|$ \emph{C++26, CMake, CTest, SQLite}}{Oct 2026 -- Present}
       \resumeItemListStart
-        \resumeItem{Architected a modular multi-file C++ core library built with CMake, featuring an SQLite-backed persistence layer, structured data models, and an FSRS scheduling engine.}
-        \resumeItem{Implemented automated unit tests with CTest to verify storage, query, and scheduling logic across clean builds (\href{https://gitlab.com/vaakapp/engine/vaak-core}{\underline{gitlab.com/vaakapp/engine/vaak-core}}).}
+        \resumeItem{Architected a modular multi-file C++26 core library built with CMake under strict compiler flags (\texttt{-Wall -Wextra -Wpedantic}), featuring RAII move-only SQLite wrappers, structured data models, and an FSRS v5 scheduling engine.}
+        \resumeItem{Implemented automated unit tests with CTest to verify storage, query, transaction rollback, and scheduling logic across clean builds (\href{https://gitlab.com/vaakapp/engine/vaak-core}{\underline{gitlab.com/vaakapp/engine/vaak-core}}).}
       \resumeItemListEnd
 
     \resumeProjectHeading
-      {\textbf{Dhwani (AR Accessibility Glasses)} $|$ \emph{ESP32-S3, PlatformIO, UDP, Python, Faster-Whisper}}{Aug 2026 -- Nov 2026}
+      {\textbf{Dhwani (AR Accessibility Glasses)} $|$ \emph{C++, ESP32-S3, PlatformIO, UDP, Python, Faster-Whisper}}{Aug 2026 -- Nov 2026}
       \resumeItemListStart
         \resumeItem{Architected wearable AR accessibility glasses on an ESP32-S3-WROOM-1 (PlatformIO) driving a vertically mirrored SSD1306 OLED holographic HUD (U8g2), GPIO haptic motor, and RGB LED hardware alerts.}
         \resumeItem{Integrated a 4-channel INMP441 MEMS microphone array streaming low-latency audio over 2.4 GHz Wi-Fi UDP with custom packet reconstruction, paired with GCC-PHAT directional localization and real-time HUD subtitles (\href{https://github.com/Dhwani-AR/ar-accessibility-glasses}{\underline{github.com/Dhwani-AR/ar-accessibility-glasses}}).}
@@ -105,18 +108,18 @@
   \resumeSubHeadingListEnd
 
 \section{Technical Skills}
- \begin{itemize}[leftmargin=6pt, label={}, topsep=3pt, partopsep=0pt, itemsep=1.5pt, parsep=0pt]
+ \begin{itemize}[leftmargin=6pt, label={}, topsep=2.5pt, partopsep=0pt, itemsep=1.2pt, parsep=0pt]
     \small{\item{
-     \textbf{Languages}{: C++, C, Python, Bash, SQL, Go, Zsh, Lua} \\
-     \textbf{Systems, UI \& Tools}{: Linux (KVM, Kernel Tuning, Cron), CMake, CTest, PyQt6, QML (QtQuick), Git, GitHub, GitLab, Docker, Kubernetes, FastAPI, SQLite, PostgreSQL, Wireshark} \\
-     \textbf{Hardware \& Robotics}{: Raspberry Pi 5, ESP32-S3 (PlatformIO), Arduino, YDLIDAR G2 (YDLidar-SDK), MAVLink Telemetry, MPU9250 IMU, DYP-A08 SONAR, NMEA GPS, \texttt{lgpio}, PCA9685 PWM} \\
+     \textbf{Languages}{: C++ (C++17, C++20, C++26), C, Python, Bash, SQL, Go} \\
+     \textbf{Systems, UI \& Tools}{: Linux (KVM, Kernel Tuning), CMake, CTest, ASan, UBSan, LSan, Qt6 (C++, QML/QtQuick, Qt Test, Multimedia), PyQt6, Android NDK, Git, GitHub, GitLab, Docker, SQLite} \\
+     \textbf{Hardware \& Robotics}{: ESP32-S3 (PlatformIO), Arduino, YDLIDAR G2 (YDLidar-SDK), MAVLink Telemetry, MPU9250 IMU, NMEA GPS, \texttt{lgpio}} \\
      \textbf{Vision \& Perception}{: OpenCV, Visual SLAM, Open3D, NCNN, ONNX, PyTorch, YOLO}
     }}
  \end{itemize}
  \vspace{-4pt}
 
 \section{Awards \& Achievements}
- \begin{itemize}[leftmargin=6pt, label={}, topsep=3pt, partopsep=0pt, itemsep=1pt, parsep=0pt]
+ \begin{itemize}[leftmargin=6pt, label={}, topsep=2.5pt, partopsep=0pt, itemsep=1pt, parsep=0pt]
     \small{\item{
      \textbf{1st Place, Innovative Model (AI \& DS):} Siddhartha Academy of Higher Education Innovation Day (Oct 2025). \\
      \textbf{AI Hackathon 2025:} AIMERS Letter of Appreciation (Feb 2025). \\

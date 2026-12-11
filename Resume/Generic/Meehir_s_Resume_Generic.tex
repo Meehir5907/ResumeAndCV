@@ -26,8 +26,8 @@
 \addtolength{\oddsidemargin}{-0.6in}
 \addtolength{\evensidemargin}{-0.6in}
 \addtolength{\textwidth}{1.2in}
-\addtolength{\topmargin}{-0.85in}
-\addtolength{\textheight}{1.75in}
+\addtolength{\topmargin}{-0.88in}
+\addtolength{\textheight}{1.80in}
 
 \urlstyle{same}
 
@@ -37,8 +37,8 @@
 
 % Balanced Section Spacing
 \titleformat{\section}{
-  \vspace{-7pt}\scshape\raggedright\large
-}{}{0em}{}[\color{black}\titlerule \vspace{-5.5pt}]
+  \vspace{-8pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-6pt}]
 
 \newcommand{\resumeItem}[1]{
   \item\small{
@@ -72,9 +72,9 @@
 
 \renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
 
-\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=8pt, label={}, topsep=4pt, partopsep=0pt, itemsep=5pt, parsep=0pt]}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=8pt, label={}, topsep=2.5pt, partopsep=0pt, itemsep=3pt, parsep=0pt]}
 \newcommand{\resumeSubHeadingListEnd}{\end{itemize}\vspace{-4pt}}
-\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=14pt, topsep=2pt, partopsep=0pt, itemsep=1.8pt, parsep=0pt]}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=14pt, topsep=1.5pt, partopsep=0pt, itemsep=1pt, parsep=0pt]}
 \newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-2pt}}
 
 \begin{document}
@@ -93,6 +93,9 @@
     \resumeSubheading
       {VIT-AP University}{Amaravati, India}
       {B.Tech in Computer Science and Engineering}{Aug 2023 -- Jun 2027 (Expected)}
+      \resumeItemListStart
+        \resumeItem{\textbf{Relevant Coursework:} Data Structures \& Algorithms, Operating Systems, Computer Networks, Database Management Systems, Software Engineering}
+      \resumeItemListEnd
   \resumeSubHeadingListEnd
 
 \section{Experience}
@@ -122,30 +125,34 @@
   \resumeSubHeadingListStart
 
     \resumeProjectHeading
+      {\textbf{MemoRe (Cross-Platform N-Back App)} $|$ \emph{C++26, Qt6/QML, CMake, SQLite, Android NDK}}{Dec 2026 -- Present}
+      \resumeItemListStart
+        \resumeItem{Architected a quad-ready N-Back engine (\texttt{memore\_core}) in C++26 with bitmask channel modeling, \texttt{std::expected} error handling, deterministic \texttt{std::mt19937\_64} sequence generation, and a clock-agnostic state machine.}
+        \resumeItem{Built a Qt6/QML frontend targeting Linux and Android NDK backed by a swappable SQLite \texttt{SessionStore}, verified with CTest under ASan, UBSan, and LSan (\href{https://github.com/Meehir5907/Memore}{\underline{github.com/Meehir5907/Memore}}).}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{Dhwani (AR Accessibility Glasses)} $|$ \emph{C++, ESP32-S3, Python, Faster-Whisper, SpeechBrain}}{Aug 2026 -- Nov 2026}
+      \resumeItemListStart
+        \resumeItem{Architected wearable AR glasses on an ESP32-S3 (PlatformIO) with a mirrored SSD1306 OLED HUD and 4-channel INMP441 MEMS mic array streaming low-latency audio over 2.4 GHz Wi-Fi UDP.}
+        \resumeItem{Built a Python AI pipeline using Faster-Whisper, GCC-PHAT localization, SpeechBrain ECAPA-TDNN speaker tracking, and VADER sentiment alerts driving live subtitles, haptic motor, and RGB LEDs (\href{https://github.com/Dhwani-AR/ar-accessibility-glasses}{\underline{github.com/Dhwani-AR/ar-accessibility-glasses}}).}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
       {\textbf{Chakshu (AI SIEM \& MDR Pipeline)} $|$ \emph{Python, Scikit-Learn, SHAP, LIME}}{Jan 2026 -- May 2026}
       \resumeItemListStart
-        \resumeItem{Engineered an AI-driven SIEM and MDR framework normalizing heterogeneous telemetry across network flows, web apps, and OS logs into a unified JSON schema.}
-        \resumeItem{Deployed Isolation Forests for L3/L4 network anomaly detection and One-Class SVMs with TF-IDF N-grams for L7 web and authentication threat isolation.}
-        \resumeItem{Built a central Fusion Engine utilizing a 60-second temporal sliding window for cross-layer cyber threat correlation, integrating SHAP and LIME for explainability.}
-        \resumeItem{GitHub: \href{https://github.com/Meehir5907/Chakshu}{\underline{github.com/Meehir5907/Chakshu}}}
+        \resumeItem{Engineered an AI-driven SIEM/MDR framework normalizing heterogeneous network, web, and OS telemetry into a unified JSON schema, deploying Isolation Forests (L3/L4) and One-Class SVMs with TF-IDF N-grams (L7).}
+        \resumeItem{Built a central Fusion Engine using a 60-second temporal sliding window for cross-layer cyber threat correlation, integrating SHAP and LIME for explainability (\href{https://github.com/Meehir5907/Chakshu}{\underline{github.com/Meehir5907/Chakshu}}).}
       \resumeItemListEnd
-    \resumeProjectHeading
-      {\textbf{Dhwani (AR Accessibility Glasses)} $|$ \emph{ESP32-S3, Python, Faster-Whisper, SpeechBrain}}{Aug 2026 -- Nov 2026}
-      \resumeItemListStart
-        \resumeItem{Architected wearable AR accessibility glasses on an ESP32-S3-WROOM-1 (PlatformIO) with a vertically mirrored SSD1306 OLED holographic HUD (U8g2) and tinted one-way glass.}
-        \resumeItem{Integrated a 4-channel INMP441 MEMS microphone array streaming low-latency audio over 2.4 GHz Wi-Fi UDP with custom packet reconstruction.}
-        \resumeItem{Built a Python AI pipeline using Faster-Whisper (base.en) with overlap deduplication, GCC-PHAT directional localization, and SpeechBrain ECAPA-TDNN speaker tracking.}
-        \resumeItem{Implemented VADER sentiment prefixes and fuzzy name-call detection to trigger real-time HUD subtitles alongside GPIO haptic motor and RGB LED accessibility alerts.}
-        \resumeItem{GitHub: \href{https://github.com/Dhwani-AR/ar-accessibility-glasses}{\underline{github.com/Dhwani-AR/ar-accessibility-glasses}}}
-      \resumeItemListEnd
+
   \resumeSubHeadingListEnd
 
 \section{Technical Skills}
- \begin{itemize}[leftmargin=8pt, label={}, topsep=3pt, partopsep=0pt, itemsep=1pt, parsep=0pt]
+ \begin{itemize}[leftmargin=8pt, label={}, topsep=2pt, partopsep=0pt, itemsep=1pt, parsep=0pt]
     \small{\item{
-     \textbf{Languages}{: Python, C, C++, SQL, Go, Bash, Kotlin, GDScript} \\
-     \textbf{AI, ML \& Vision}{: PyTorch, TensorFlow, Scikit-Learn, OpenCV, Matplotlib, Numpy YOLO, MediaPipe, FAISS, Transformers, LangChain, SHAP, LIME} \\
-     \textbf{Systems \& Tools}{: Linux (KVM, Kernel Tuning), Docker, Kubernetes, Git, GitHub, FastAPI, SQLite, PostgreSQL, Neo4j, QML, Volatility 3, Wireshark, Suricata} \\
+     \textbf{Languages}{: Python, C, C++ (C++17/20/26), SQL, Go, Bash, Kotlin, GDScript} \\
+     \textbf{AI, ML \& Vision}{: PyTorch, TensorFlow, Scikit-Learn, OpenCV, NumPy, Matplotlib, YOLO, MediaPipe, FAISS, Transformers, SHAP, LIME} \\
+     \textbf{Systems \& Tools}{: Linux (KVM, Kernel Tuning), CMake, CTest, Qt6/QML, Docker, Git, GitHub, FastAPI, SQLite, PostgreSQL, Neo4j, Burp Suite, Nmap, Wireshark, Suricata, Volatility 3} \\
      \textbf{Hardware \& Edge}{: ESP32-S3, Arduino, LiDAR (YDLIDAR), MAVLink Telemetry, Raspberry Pi} \\
      \textbf{Core Domains}{: Computer Vision, Visual SLAM, Cybersecurity (SIEM, MDR), Digital \& Memory Forensics, Unsupervised Learning}
     }}
@@ -153,7 +160,7 @@
  \vspace{-4pt}
 
 \section{Awards \& Achievements}
- \begin{itemize}[leftmargin=8pt, label={}, topsep=3pt, partopsep=0pt, itemsep=1pt, parsep=0pt]
+ \begin{itemize}[leftmargin=8pt, label={}, topsep=2pt, partopsep=0pt, itemsep=1pt, parsep=0pt]
     \small{\item{
      \textbf{1st Place, Innovative Model (AI \& DS):} Siddhartha Academy of Higher Education Innovation Day (Oct 2025). \\
      \textbf{AI Hackathon 2025:} AIMERS Letter of Appreciation (Feb 2025). \\
